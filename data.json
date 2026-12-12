@@ -1,0 +1,1090 @@
+{
+  "generated_at": "12/12/2026 12:50:24",
+  "cluster_name": "Apuana HPC Cluster",
+  "summary": {
+    "total_nodes": 10,
+    "active_nodes": 5,
+    "down_nodes": 5,
+    "total_gpus": 58,
+    "active_gpus": 11,
+    "running_jobs": 12,
+    "pending_jobs": 0,
+    "total_power_kw": 1.67,
+    "avg_power_gpu_w": 28.8,
+    "avg_temp_gpu_c": 38.0,
+    "jobs_today": 2255,
+    "overall_status": "degraded"
+  },
+  "nodes": [
+    {
+      "hostname": "cluster-node1",
+      "state": "mix",
+      "status_label": "Misto",
+      "status_color": "amber",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " NVIDIA GeForce RTX 3090",
+          "temperature": 44,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "DIA GeForce RTX 3090",
+          "temperature": 47,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 24.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "GeForce RTX 3090",
+          "temperature": 43,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 14.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IA GeForce RTX 3090",
+          "temperature": 49,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 23.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IDIA GeForce RTX 3090",
+          "temperature": 35,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 16.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA GeForce RTX 3090",
+          "temperature": 48,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 24.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA GeForce RTX 5090",
+          "temperature": 46,
+          "memory_used": 5,
+          "memory_total": 40960,
+          "memory_percent": 0,
+          "power_watts": 13.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "VIDIA GeForce RTX 3090",
+          "temperature": 50,
+          "memory_used": 1646,
+          "memory_total": 24576,
+          "memory_percent": 6,
+          "power_watts": 24.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node2",
+      "state": "down*",
+      "status_label": "Inativo",
+      "status_color": "rose",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " GeForce RTX 3090",
+          "temperature": 35,
+          "memory_used": 0,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": " NVIDIA GeForce RTX 3090",
+          "temperature": 40,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "A GeForce RTX 3090",
+          "temperature": 33,
+          "memory_used": 0,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "DIA GeForce RTX 3090",
+          "temperature": 37,
+          "memory_used": 0,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IA GeForce RTX 3090",
+          "temperature": 31,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 10.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IDIA GeForce RTX 3090",
+          "temperature": 23,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 20.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA GeForce RTX 3090",
+          "temperature": 33,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 14.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "VIDIA GeForce RTX 3090",
+          "temperature": 21,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 20.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "eForce RTX 3090",
+          "temperature": 35,
+          "memory_used": 0,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node3",
+      "state": "idle",
+      "status_label": "Livre",
+      "status_color": "emerald",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " NVIDIA GeForce RTX 3090",
+          "temperature": 33,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node4",
+      "state": "drng",
+      "status_label": "drng",
+      "status_color": "gray",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " NVIDIA GeForce RTX 3090",
+          "temperature": 33,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "DIA GeForce RTX 3090",
+          "temperature": 31,
+          "memory_used": 0,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 19.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IDIA GeForce RTX 3090",
+          "temperature": 35,
+          "memory_used": 0,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA GeForce RTX 3090",
+          "temperature": 76,
+          "memory_used": 24101,
+          "memory_total": 24576,
+          "memory_percent": 98,
+          "power_watts": 347.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVNVIDIA GeForce RTX 3090",
+          "temperature": 31,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 27.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "VIDIA GeForce RTX 3090",
+          "temperature": 30,
+          "memory_used": 2706,
+          "memory_total": 24576,
+          "memory_percent": 11,
+          "power_watts": 19.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node5",
+      "state": "idle",
+      "status_label": "Livre",
+      "status_color": "emerald",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " NVIDIA GeForce RTX 3090",
+          "temperature": 77,
+          "memory_used": 21935,
+          "memory_total": 24576,
+          "memory_percent": 89,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node6",
+      "state": "idle",
+      "status_label": "Livre",
+      "status_color": "emerald",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " NVIDIA A100 80GB PCIe",
+          "temperature": 52,
+          "memory_used": 10848,
+          "memory_total": 81920,
+          "memory_percent": 13,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA A100 80GB PCIe",
+          "temperature": 42,
+          "memory_used": 207,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 47.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDNVIDIA A100 80GB PCIe",
+          "temperature": 39,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVNVIDIA A100 80GB PCIe",
+          "temperature": 38,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node7",
+      "state": "mix",
+      "status_label": "Misto",
+      "status_color": "amber",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " A100 80GB PCIe",
+          "temperature": 44,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": " NVIDIA A100 80GB PCIe",
+          "temperature": 39,
+          "memory_used": 7236,
+          "memory_total": 81920,
+          "memory_percent": 8,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "80GB PCIe",
+          "temperature": 33,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "A A100 80GB PCIe",
+          "temperature": 33,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 44.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "DIA A100 80GB PCIe",
+          "temperature": 29,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 43.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IA A100 80GB PCIe",
+          "temperature": 33,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 44.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IDIA A100 80GB PCIe",
+          "temperature": 32,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 44.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA A100 80GB PCIe",
+          "temperature": 45,
+          "memory_used": 15541,
+          "memory_total": 81920,
+          "memory_percent": 18,
+          "power_watts": 88.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVNVIDIA A100 80GB PCIe",
+          "temperature": 38,
+          "memory_used": 66647,
+          "memory_total": 81920,
+          "memory_percent": 81,
+          "power_watts": 66.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "VIDIA A100 80GB PCIe",
+          "temperature": 34,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 44.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node8",
+      "state": "down*",
+      "status_label": "Inativo",
+      "status_color": "rose",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " NVIDIA A100 80GB PCIe",
+          "temperature": 34,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "DIA L40S",
+          "temperature": 27,
+          "memory_used": 0,
+          "memory_total": 40960,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IA A100 80GB PCIe",
+          "temperature": 35,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA A100 80GB PCIe",
+          "temperature": 30,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA L40S",
+          "temperature": 23,
+          "memory_used": 0,
+          "memory_total": 40960,
+          "memory_percent": 0,
+          "power_watts": 24.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVINVIDIA L40S",
+          "temperature": 47,
+          "memory_used": 0,
+          "memory_total": 40960,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVNVIDIA L40S",
+          "temperature": 26,
+          "memory_used": 0,
+          "memory_total": 40960,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node9",
+      "state": "drng",
+      "status_label": "drng",
+      "status_color": "gray",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " NVIDIA A100 80GB PCIe",
+          "temperature": 53,
+          "memory_used": 2779,
+          "memory_total": 81920,
+          "memory_percent": 3,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "0 80GB PCIe",
+          "temperature": 28,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "0GB PCIe",
+          "temperature": 41,
+          "memory_used": 0,
+          "memory_total": 40960,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "A A100 80GB PCIe",
+          "temperature": 72,
+          "memory_used": 78035,
+          "memory_total": 81920,
+          "memory_percent": 95,
+          "power_watts": 300.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "DIA A100 80GB PCIe",
+          "temperature": 33,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 44.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IA A100 80GB PCIe",
+          "temperature": 32,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 44.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "IDIA A100 80GB PCIe",
+          "temperature": 29,
+          "memory_used": 13207,
+          "memory_total": 81920,
+          "memory_percent": 16,
+          "power_watts": 63.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA A100 80GB PCIe",
+          "temperature": 34,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 44.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDINVIDIA A100 80GB PCIe",
+          "temperature": 33,
+          "memory_used": 669,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 69.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "VIDIA A100 80GB PCIe",
+          "temperature": 44,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 47.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node10",
+      "state": "down*",
+      "status_label": "Inativo",
+      "status_color": "rose",
+      "last_updated": "2026-12-12 12:40:11",
+      "gpus": [
+        {
+          "name": " NVIDIA A100 80GB PCIe",
+          "temperature": 33,
+          "memory_used": 0,
+          "memory_total": 81920,
+          "memory_percent": 0,
+          "power_watts": 0.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+          "temperature": 24,
+          "memory_used": 2,
+          "memory_total": 40960,
+          "memory_percent": 0,
+          "power_watts": 4.0,
+          "power_limit_watts": 400
+        }
+      ]
+    }
+  ],
+  "queue": [
+    {
+      "jobid": 48250,
+      "name": "ms-select",
+      "user": "acc3",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "5:19:17",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 48250,
+      "name": "ms-select",
+      "user": "acc3",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "5:29:16",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 48245,
+      "name": "v21-run-g1-791ded76",
+      "user": "gwam",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "8:17:42",
+      "nodelist": "cluster-node4"
+    },
+    {
+      "jobid": 48245,
+      "name": "v21-run-g1-791ded76",
+      "user": "gwam",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "8:27:41",
+      "nodelist": "cluster-node4"
+    },
+    {
+      "jobid": 48218,
+      "name": "v21-run-g1-0963cbb3",
+      "user": "gwam",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "11:59:01",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 48218,
+      "name": "v21-run-g1-0963cbb3",
+      "user": "gwam",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "12:09:00",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 35636,
+      "name": "audio164_job",
+      "user": "crgs",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "1 day, 11:42:35",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 35636,
+      "name": "audio164_job",
+      "user": "crgs",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "1 day, 11:52:34",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 35511,
+      "name": "piarena_atk",
+      "user": "mpps",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "22:21:52",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 35511,
+      "name": "piarena_atk",
+      "user": "mpps",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "22:11:53",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 35074,
+      "name": "gendata",
+      "user": "nc",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "4 days, 15:50:45",
+      "nodelist": "cluster-node9"
+    },
+    {
+      "jobid": 35074,
+      "name": "gendata",
+      "user": "nc",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "4 days, 15:40:46",
+      "nodelist": "cluster-node9"
+    }
+  ],
+  "filesystem": [
+    {
+      "mounted": "/",
+      "filesystem": "/dev/nvme0n1p4",
+      "size": "2.1T",
+      "used": "174G",
+      "avail": "1.8T",
+      "usepercent": 10
+    },
+    {
+      "mounted": "/boot",
+      "filesystem": "/dev/nvme0n1p2",
+      "size": "474M",
+      "used": "154M",
+      "avail": "284M",
+      "usepercent": 36
+    },
+    {
+      "mounted": "/boot/efi",
+      "filesystem": "/dev/nvme0n1p1",
+      "size": "1.2G",
+      "used": "6.4M",
+      "avail": "1.2G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/data",
+      "filesystem": "/dev/nvme0n1p1",
+      "size": "944G",
+      "used": "160G",
+      "avail": "737G",
+      "usepercent": 18
+    },
+    {
+      "mounted": "/dev/shm",
+      "filesystem": "tmpfs",
+      "size": "68G",
+      "used": "2.4M",
+      "avail": "68G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/home/CIN",
+      "filesystem": "truenas02.cin.ufpe.br:/mnt/TrueNAS02-pool/nfsshared/apuana-homedirs",
+      "size": "29T",
+      "used": "16T",
+      "avail": "13T",
+      "usepercent": 55
+    },
+    {
+      "mounted": "/run",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "18M",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/lock",
+      "filesystem": "tmpfs",
+      "size": "5.3M",
+      "used": "0",
+      "avail": "5.3M",
+      "usepercent": 0
+    },
+    {
+      "mounted": "/run/user/1000",
+      "filesystem": "tmpfs",
+      "size": "55G",
+      "used": "8.2k",
+      "avail": "55G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781832136",
+      "filesystem": "tmpfs",
+      "size": "55G",
+      "used": "8.2k",
+      "avail": "55G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781840653",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "8.2k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781845068",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "8.2k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781845069",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "8.2k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781848946",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "13k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781849408",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "8.2k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781850255",
+      "filesystem": "tmpfs",
+      "size": "55G",
+      "used": "8.2k",
+      "avail": "55G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/sys/firmware/efi/efivars",
+      "filesystem": "efivarfs",
+      "size": "132k",
+      "used": "37k",
+      "avail": "90k",
+      "usepercent": 30
+    }
+  ],
+  "utilization_history": {
+    "labels": [
+      "25/04",
+      "26/04",
+      "27/04",
+      "28/04",
+      "29/04",
+      "30/04",
+      "01/05",
+      "02/05",
+      "03/05",
+      "04/05",
+      "05/05",
+      "06/05",
+      "07/05",
+      "08/05",
+      "09/05",
+      "10/05",
+      "11/05",
+      "12/05",
+      "13/05",
+      "14/05",
+      "15/05",
+      "16/05",
+      "17/05",
+      "18/05",
+      "19/05",
+      "20/05",
+      "21/05",
+      "22/05",
+      "23/05",
+      "24/05"
+    ],
+    "occupation": [
+      0.0,
+      0.0,
+      0.0,
+      1649.0,
+      721.0,
+      0.0,
+      0.0,
+      675.0,
+      0.0,
+      526.0,
+      9.0,
+      12.0,
+      8.0,
+      257.0,
+      0.0,
+      0.0,
+      377.0,
+      55.0,
+      8.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      455.0,
+      107.0,
+      365.0,
+      0.0,
+      1279.0,
+      53.0,
+      275.0
+    ],
+    "idle": [
+      100.0,
+      100.0,
+      6154.0,
+      1748.0,
+      9279.0,
+      100.0,
+      100.0,
+      5725.0,
+      52.0,
+      8274.0,
+      91.0,
+      88.0,
+      92.0,
+      9743.0,
+      100.0,
+      100.0,
+      9623.0,
+      945.0,
+      92.0,
+      100.0,
+      100.0,
+      0.0,
+      0.0,
+      5945.0,
+      9893.0,
+      9635.0,
+      100.0,
+      8721.0,
+      9947.0,
+      3039.0
+    ],
+    "unavailability": [
+      0.0,
+      0.0,
+      3846.0,
+      6154.0,
+      0.0,
+      0.0,
+      0.0,
+      36.0,
+      48.0,
+      12.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      100.0,
+      100.0,
+      36.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "daily_jobs_history": {
+    "labels": [
+      "30/11",
+      "03/12",
+      "04/12",
+      "05/12",
+      "06/12",
+      "07/12",
+      "08/12",
+      "09/12"
+    ],
+    "cpu_jobs": [
+      0,
+      0,
+      160,
+      192,
+      480,
+      16576,
+      13400,
+      1086
+    ],
+    "gpu_jobs": [
+      256,
+      1216,
+      160,
+      288,
+      480,
+      16416,
+      13530,
+      1169
+    ],
+    "total_jobs": [
+      256,
+      1216,
+      320,
+      480,
+      960,
+      32992,
+      26930,
+      2255
+    ]
+  },
+  "nodes_power_temp": {
+    "labels": [
+      "node1",
+      "node2",
+      "node3",
+      "node4",
+      "node5",
+      "node6",
+      "node7",
+      "node8",
+      "node9",
+      "node10"
+    ],
+    "power_watts": [
+      138.0,
+      64.0,
+      0.0,
+      412.0,
+      0.0,
+      47.0,
+      373.0,
+      24.0,
+      611.0,
+      4.0
+    ],
+    "avg_temp": [
+      45.2,
+      32.0,
+      33.0,
+      39.3,
+      77.0,
+      42.8,
+      36.0,
+      31.7,
+      39.9,
+      28.5
+    ]
+  }
+}
