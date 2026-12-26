@@ -1,0 +1,686 @@
+{
+  "generated_at": "26/12/2026 13:10:35",
+  "cluster_name": "Apuana HPC Cluster",
+  "summary": {
+    "total_nodes": 10,
+    "active_nodes": 7,
+    "down_nodes": 3,
+    "total_gpus": 10,
+    "active_gpus": 7,
+    "running_jobs": 12,
+    "pending_jobs": 0,
+    "total_power_kw": 1.61,
+    "avg_power_gpu_w": 160.6,
+    "avg_temp_gpu_c": 56.1,
+    "jobs_today": 111,
+    "overall_status": "degraded"
+  },
+  "nodes": [
+    {
+      "hostname": "cluster-node1",
+      "state": "down",
+      "status_label": "Inativo",
+      "status_color": "rose",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 3090",
+          "temperature": 41,
+          "memory_used": 1,
+          "memory_total": 24576,
+          "memory_percent": 0,
+          "power_watts": 23.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA GeForce RTX 5090",
+          "temperature": 43,
+          "memory_used": 2,
+          "memory_total": 32768,
+          "memory_percent": 0,
+          "power_watts": 13.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node2",
+      "state": "down*",
+      "status_label": "Inativo",
+      "status_color": "rose",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": []
+    },
+    {
+      "hostname": "cluster-node3",
+      "state": "mix",
+      "status_label": "Misto",
+      "status_color": "amber",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": []
+    },
+    {
+      "hostname": "cluster-node4",
+      "state": "mix",
+      "status_label": "Misto",
+      "status_color": "amber",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 3090",
+          "temperature": 74,
+          "memory_used": 18795,
+          "memory_total": 24576,
+          "memory_percent": 76,
+          "power_watts": 343.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA GeForce RTX 3090",
+          "temperature": 54,
+          "memory_used": 5447,
+          "memory_total": 24576,
+          "memory_percent": 22,
+          "power_watts": 112.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node5",
+      "state": "mix",
+      "status_label": "Misto",
+      "status_color": "amber",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": []
+    },
+    {
+      "hostname": "cluster-node6",
+      "state": "mix",
+      "status_label": "Misto",
+      "status_color": "amber",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": [
+        {
+          "name": "NVIDIA A100 80GB PCIe",
+          "temperature": 61,
+          "memory_used": 20765,
+          "memory_total": 81920,
+          "memory_percent": 25,
+          "power_watts": 197.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node7",
+      "state": "mix",
+      "status_label": "Misto",
+      "status_color": "amber",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": [
+        {
+          "name": "NVIDIA A100 80GB PCIe",
+          "temperature": 73,
+          "memory_used": 19699,
+          "memory_total": 81920,
+          "memory_percent": 24,
+          "power_watts": 205.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA A100 80GB PCIe",
+          "temperature": 57,
+          "memory_used": 23799,
+          "memory_total": 81920,
+          "memory_percent": 29,
+          "power_watts": 170.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node8",
+      "state": "mix",
+      "status_label": "Misto",
+      "status_color": "amber",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": [
+        {
+          "name": "NVIDIA L40S",
+          "temperature": 70,
+          "memory_used": 4775,
+          "memory_total": 49152,
+          "memory_percent": 9,
+          "power_watts": 319.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node9",
+      "state": "mix",
+      "status_label": "Misto",
+      "status_color": "amber",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": [
+        {
+          "name": "NVIDIA A100 80GB PCIe",
+          "temperature": 34,
+          "memory_used": 847,
+          "memory_total": 81920,
+          "memory_percent": 1,
+          "power_watts": 67.0,
+          "power_limit_watts": 400
+        },
+        {
+          "name": "NVIDIA A100 80GB PCIe",
+          "temperature": 54,
+          "memory_used": 23801,
+          "memory_total": 81920,
+          "memory_percent": 29,
+          "power_watts": 157.0,
+          "power_limit_watts": 400
+        }
+      ]
+    },
+    {
+      "hostname": "cluster-node10",
+      "state": "down*",
+      "status_label": "Inativo",
+      "status_color": "rose",
+      "last_updated": "2026-12-26 13:00:06",
+      "gpus": []
+    }
+  ],
+  "queue": [
+    {
+      "jobid": 104354,
+      "name": "depthpro-hr",
+      "user": "acvmg",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "1:27:04",
+      "nodelist": "cluster-node4"
+    },
+    {
+      "jobid": 104316,
+      "name": "maal_v2_l0_train",
+      "user": "gamf",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "2:38:33",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 104160,
+      "name": "v2x-run",
+      "user": "wlc2",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "0:49:39",
+      "nodelist": "cluster-node4"
+    },
+    {
+      "jobid": 104082,
+      "name": "tunning_real",
+      "user": "jnas",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "14:41:16",
+      "nodelist": "cluster-node3"
+    },
+    {
+      "jobid": 104011,
+      "name": "sags-nos",
+      "user": "gwam",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "19:09:10",
+      "nodelist": "cluster-node[6,8]"
+    },
+    {
+      "jobid": 103962,
+      "name": "ms-select",
+      "user": "acc3",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "20:38:05",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 103854,
+      "name": "sags-fatia-a",
+      "user": "gwam",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "22:56:51",
+      "nodelist": "cluster-node6"
+    },
+    {
+      "jobid": 103851,
+      "name": "sags-e15",
+      "user": "gwam",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "23:44:53",
+      "nodelist": "cluster-node7"
+    },
+    {
+      "jobid": 103785,
+      "name": "ctrl_bundle",
+      "user": "fam3",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "1:56:11",
+      "nodelist": "cluster-node3"
+    },
+    {
+      "jobid": 103454,
+      "name": "pebble_quad",
+      "user": "pmdbma",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "1 day, 10:58:16",
+      "nodelist": "cluster-node5"
+    },
+    {
+      "jobid": 103452,
+      "name": "pebble_quad",
+      "user": "pmdbma",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "1 day, 11:10:46",
+      "nodelist": "cluster-node5"
+    },
+    {
+      "jobid": 102451,
+      "name": "maal_v2_train",
+      "user": "gamf",
+      "state": "RUNNING",
+      "state_badge": "R",
+      "time": "4:33:27",
+      "nodelist": "cluster-node9"
+    }
+  ],
+  "filesystem": [
+    {
+      "mounted": "/",
+      "filesystem": "/dev/sda4",
+      "size": "223G",
+      "used": "146G",
+      "avail": "66G",
+      "usepercent": 69
+    },
+    {
+      "mounted": "/boot",
+      "filesystem": "/dev/sda2",
+      "size": "474M",
+      "used": "448M",
+      "avail": "0",
+      "usepercent": 100
+    },
+    {
+      "mounted": "/boot/efi",
+      "filesystem": "/dev/sda1",
+      "size": "1.2G",
+      "used": "6.4M",
+      "avail": "1.2G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/data",
+      "filesystem": "/dev/nvme0n1p1",
+      "size": "944G",
+      "used": "160G",
+      "avail": "737G",
+      "usepercent": 18
+    },
+    {
+      "mounted": "/dev/shm",
+      "filesystem": "tmpfs",
+      "size": "271G",
+      "used": "243G",
+      "avail": "28G",
+      "usepercent": 90
+    },
+    {
+      "mounted": "/home/CIN",
+      "filesystem": "truenas02.cin.ufpe.br:/mnt/TrueNAS02-pool/nfsshared/apuana-homedirs",
+      "size": "29T",
+      "used": "18T",
+      "avail": "12T",
+      "usepercent": 61
+    },
+    {
+      "mounted": "/run",
+      "filesystem": "tmpfs",
+      "size": "55G",
+      "used": "3.2M",
+      "avail": "55G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/lock",
+      "filesystem": "tmpfs",
+      "size": "5.3M",
+      "used": "0",
+      "avail": "5.3M",
+      "usepercent": 0
+    },
+    {
+      "mounted": "/run/user/0",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "8.2k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1000",
+      "filesystem": "tmpfs",
+      "size": "55G",
+      "used": "8.2k",
+      "avail": "55G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781832136",
+      "filesystem": "tmpfs",
+      "size": "55G",
+      "used": "8.2k",
+      "avail": "55G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781840653",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "8.2k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781845068",
+      "filesystem": "tmpfs",
+      "size": "55G",
+      "used": "8.2k",
+      "avail": "55G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781845069",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "8.2k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781848946",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "13k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781849408",
+      "filesystem": "tmpfs",
+      "size": "14G",
+      "used": "8.2k",
+      "avail": "14G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/run/user/1781850255",
+      "filesystem": "tmpfs",
+      "size": "55G",
+      "used": "8.2k",
+      "avail": "55G",
+      "usepercent": 1
+    },
+    {
+      "mounted": "/sys/firmware/efi/efivars",
+      "filesystem": "efivarfs",
+      "size": "525k",
+      "used": "108k",
+      "avail": "412k",
+      "usepercent": 21
+    }
+  ],
+  "utilization_history": {
+    "labels": [
+      "25/10",
+      "26/10",
+      "27/10",
+      "28/10",
+      "29/10",
+      "30/10",
+      "31/10",
+      "01/11",
+      "02/11",
+      "03/11",
+      "04/11",
+      "05/11",
+      "06/11",
+      "07/11",
+      "08/11",
+      "08/12",
+      "09/12",
+      "14/12",
+      "15/12",
+      "16/12",
+      "17/12",
+      "18/12",
+      "19/12",
+      "20/12",
+      "21/12",
+      "22/12",
+      "23/12",
+      "24/12",
+      "25/12",
+      "26/12"
+    ],
+    "occupation": [
+      6.56,
+      11.12,
+      12.06,
+      10.86,
+      11.79,
+      16.74,
+      12.2,
+      12.78,
+      22.72,
+      20.13,
+      32.26,
+      28.57,
+      30.93,
+      34.62,
+      30.86,
+      15.95,
+      11.06,
+      9.99,
+      12.23,
+      6.02,
+      7.27,
+      8.79,
+      13.25,
+      16.08,
+      13.77,
+      11.62,
+      9.79,
+      10.52,
+      10.38,
+      18.15
+    ],
+    "idle": [
+      53.44,
+      45.39,
+      41.45,
+      41.8,
+      40.37,
+      30.51,
+      36.45,
+      41.85,
+      18.06,
+      2.33,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      9.21,
+      9.66,
+      27.64,
+      40.22,
+      36.95,
+      45.31,
+      48.9,
+      39.76,
+      22.5,
+      0.16,
+      26.58,
+      46.89,
+      29.87,
+      19.1,
+      30.24,
+      34.03
+    ],
+    "unavailability": [
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.42,
+      47.09,
+      44.17,
+      43.47,
+      31.45,
+      20.25,
+      28.07,
+      28.0,
+      28.0,
+      28.0,
+      28.0,
+      28.0,
+      28.0,
+      28.0,
+      28.0
+    ]
+  },
+  "daily_jobs_history": {
+    "labels": [
+      "13/12",
+      "14/12",
+      "15/12",
+      "16/12",
+      "17/12",
+      "18/12",
+      "19/12",
+      "20/12",
+      "21/12",
+      "22/12",
+      "23/12",
+      "24/12",
+      "25/12",
+      "26/12"
+    ],
+    "cpu_jobs": [
+      6,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gpu_jobs": [
+      130,
+      498,
+      346,
+      1284,
+      737,
+      42,
+      44,
+      67,
+      138,
+      68,
+      219,
+      318,
+      363,
+      111
+    ],
+    "total_jobs": [
+      136,
+      499,
+      346,
+      1284,
+      737,
+      42,
+      44,
+      67,
+      138,
+      68,
+      219,
+      318,
+      363,
+      111
+    ]
+  },
+  "nodes_power_temp": {
+    "labels": [
+      "node1",
+      "node2",
+      "node3",
+      "node4",
+      "node5",
+      "node6",
+      "node7",
+      "node8",
+      "node9",
+      "node10"
+    ],
+    "power_watts": [
+      36.0,
+      0.0,
+      0.0,
+      455.0,
+      0.0,
+      197.0,
+      375.0,
+      319.0,
+      224.0,
+      0.0
+    ],
+    "avg_temp": [
+      42.0,
+      0.0,
+      0.0,
+      64.0,
+      0.0,
+      61.0,
+      65.0,
+      70.0,
+      44.0,
+      0.0
+    ]
+  }
+}
